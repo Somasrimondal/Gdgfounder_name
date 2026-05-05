@@ -1,0 +1,254 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #F7F9F9;
+  color: #E8EAE8;
+}
+
+#main {
+  width: 100%;
+  height: 100%;
+  padding: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.top-nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0e0c0c;
+  color: rgba(255, 255, 255, 0.764);
+ min-height: 60px; 
+ box-sizing: border-box;
+}
+.info span{
+  padding-left: 80px;
+}
+.select {
+  padding-right: 60px;
+  
+}
+ .select a{
+  text-decoration: none;
+  color: white
+  
+} 
+.select a:hover{
+  color: red;
+  
+}
+.select button{
+  margin-left: 20px;
+  width: 100px;
+}
+.card {
+  background-color: rgba(0, 0, 10, 0.26);
+  border: 2.5px solid #33333356;
+  border-radius: 20px;
+  
+  width: 350px;
+  overflow: hidden;
+  transition: all 0.1S ease-in-out;
+}
+.card:hover{
+  transform: translateY(-8px);
+  border-color: #0950c98a;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background-color: #eee;
+  font-weight: bold;
+  
+   background-color: rgba(28, 28, 29, 0.8);
+  backdrop-filter: blur(10px); 
+}
+nav.h2{
+  color: white;
+}
+.navbar{
+  margin-bottom: 100px;
+}
+
+.inner {
+  background-color: rgba(0, 0, 0, 0.26);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 100%;
+  align-items: center;
+  padding: 25px 20px;
+  gap: 6px;
+  /* Reduced gap */
+}
+ .social{
+  
+  padding-top: 20px;
+  color: #0e0c0c;
+}
+.social i{
+  color: black;
+  font-size: 20px;
+}
+.social i:hover{
+  transition: all 0.2s ease;
+  transform: translateY(-3px);
+  color: #D4af37;
+}
+img {
+  width: 250px;
+  height: 250px;
+  border-radius: 20%;
+  object-fit: cover;
+  margin-bottom: 6px;
+  background-color: #252525;
+  border: 3PX solid #333;
+}
+img:hover{
+  background-color: #8AB4F8;
+}
+h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  text-align: center;
+  color: WHITE;
+}
+
+h3 {
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.934);
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 15px;
+  color: white;
+}
+
+p {
+  text-align: center;
+  color:rgba(244, 241, 241, 0.99);
+  font-size: 20px;
+  padding: 0 10px;
+  font-weight: 100px;
+  font-style: italic;
+}
+.inner span{
+  color: #f5e5e5;
+}
+
+button {
+  width: 10vw;
+  font-size: medium;
+  margin-top: 4px;
+  background-color: #dad5d5;
+  border-radius: 20px;
+  cursor: pointer;
+}
+button:active{
+  scale: 0.95;
+}
+
+#navbar{
+  width: 100%;
+  min-height: 15vh;
+  background-color: #f8f9fa;
+  color: black;
+
+}
+.left-nav h1{
+  margin-top: 20px;
+  font-size: 2.8rem;
+  background: linear-gradient(90deg,#4285F4,#EA4335,#FBBC04,#34A853);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; 
+}
+.left-nav p{
+  color: #1d1d1e;
+  font-size: 1.1rem;
+  font-weight: 30px;
+}
+.footer-contact{
+  padding-left: 100px;
+}
+.footer-contact h2{
+  color: black;
+  margin-bottom: 10px;
+}
+
+.footer-bottom{
+  color: white;
+  background-color: black;
+}
+@media (max-width: 480px) {
+
+  #navbar {
+    min-height: auto;
+    padding: 10px;
+  }
+   .top-nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 5px;
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+   
+  } 
+  .info{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .info span{
+    white-space: nowrap;
+    font-size: 10px;
+    padding-left: 2px;
+    line-height: 1px;
+    color: white;
+  }
+  .select{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+    font-size: 15px;
+  }
+.select button{
+  width: 70px;
+}
+  
+  .left-nav h1 {
+   font-size: 1.5rem;
+   margin-top: 10px;
+   text-align: center;
+  }
+
+  .left-nav p {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .footer-contact {
+    padding-left: 20px;
+    text-align: center;
+  }
+  .footer-bottom p {
+    font-size: 15px;
+    
+  
+  }
+
+}
